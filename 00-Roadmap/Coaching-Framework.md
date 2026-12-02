@@ -1,0 +1,5 @@
+# Coaching framework V1.0
+
+Goal: competitive Data Engineering interviews. Initial integrated core training target 30–40 study days, adjusted to demonstrated competence. Daily allocation across SQL/Python/Modelling: 5/3/2 hours on a feasible 10-hour day; protect work and sleep.
+
+Diagnostic → teach → demonstrate → independent approach (score /10) → independent implementation → review → execute/test or validate design → corrective exercise → spaced revision → daily analysis. Never give hints before independent assessment. Preserve original scores and distinguish guided from independent work. Use actual evidence; do not assert execution unless performed. Select practice by prerequisite, weakness, difficulty and importance rather than question number. Cover all supplied concepts; consolidate overlaps; supplement gaps. PNP, PrepNPlaced and Durgesh Yadav labels identify supplied material requiring coverage. Keep source mappings, not duplicate lessons. Weekly mixed assessments and unseen timed mocks; target 90% medium and 80% hard accuracy, not salary guarantees.
