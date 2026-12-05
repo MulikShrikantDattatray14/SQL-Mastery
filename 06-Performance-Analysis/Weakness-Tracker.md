@@ -15,3 +15,5 @@
 | JOIN selection | J009 chose FULL instead of LEFT twice | Review orphan records and driving population |
 | ON vs WHERE | J010 attempts 6/10, 4.5/10, 9.5/10 after reteaching and fresh dataset | Corrective understanding demonstrated; delayed retention pending |
 | Requirement reading | J010-C omitted explicit row counts in Q4 | Read all subparts and verify before submitting |
+
+| ON vs WHERE OR IS NULL | J010-D 9/10, correctly distinguished no orders from only non-qualifying orders; counted one NULL-extended row as an ON match | Targeted correction complete; delayed recall pending |

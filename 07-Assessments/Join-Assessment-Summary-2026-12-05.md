@@ -1,6 +1,6 @@
 # JOIN assessment summary through 2026-12-05
 
-Historical scores as recorded in coaching sessions; different rubrics are not directly comparable. No new runtime verification performed in this checkpoint.
+Historical scores as recorded in coaching sessions; different rubrics are not directly comparable. Earlier historical runtime claims are not counted as verified unless tool evidence exists. J010-D verification recorded below.
 
 | Assessment | Score | Outcome |
 |---|---:|---|
@@ -18,4 +18,8 @@ Historical scores as recorded in coaching sessions; different rubrics are not di
 | J010 reattempt | 4.5/10 | Same weaknesses persisted |
 | J010-C | 9.5/10 | Fresh dataset, correct row counts 8 and 5, null IDs 2/4/5; inner equivalence correct, explicit counts omitted |
 
-Next: J010-D. See revision queue and weakness tracker. Guided solutions do not count as independently solved.
+| J010-D | 9/10 | Targeted diagnostic with intermediate table provided: C returns IDs 1/3/4; correctly explained Priya excluded and Neha retained; incorrectly included Neha among ON matches before NULL extension. |
+
+J010-D actual SQLite 3.46.1 execution: A 4 rows (1/2/3/4), B 2 rows (1/3), C 3 rows (1/3/4). SQL Server untested.
+
+Next: J011. See revision queue and weakness tracker. Guided solutions do not count as independently solved.
