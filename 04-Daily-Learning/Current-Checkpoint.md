@@ -1,12 +1,12 @@
 # Current checkpoint — 2026-12-05
 
 ## Resume here
-J011-C — source NULL vs JOIN-generated NULL; identify unmatched rows via a guaranteed non-null right-side identifier. J011-A three-valued logic assessment deferred; J011-B NULL-key joins passed 9/10, J012 duplicates/fan-out, J013 semi/anti joins, J014 advanced interview, J015 independent assessment, J016 revision/retention.
+J011-D — COUNT and SUM after OUTER JOIN; J011-A three-valued logic assessment deferred; J011-B and J011-C passed 9/10 each, J012 duplicates/fan-out, J013 semi/anti joins, J014 advanced interview, J015 independent assessment, J016 revision/retention.
 
 ## Progress
 - JOIN teaching milestones: 10/16 (62.5%); J010-C 9.5/10 and J010-D 9/10 (intermediate table supplied) completed; delayed retention pending.
 - Foundation teaching: 12/12; estimated overall competency 15/20, not mastery.
-- 52 revision concepts tracked in conversation; R040–R052 individually added to repository, earlier concepts summarized but not exhaustively backfilled.
+- 54 revision concepts tracked in conversation; R040–R054 individually added to repository, earlier concepts summarized but not exhaustively backfilled.
 - J008-G supplier report independent reattempt pending; full outer emulation and self-join independent retention pending.
 - SQL Server and SQLite only. SQL Server runtime not available in prior sessions; execution claims without tool evidence are not counted as verified.
 - Core three-subject target: 30–40 study days, interview proficiency not production mastery; 50/30/20 SQL/Python/Modelling after JOINs, 8.5 planned hours regular days and half Sundays.

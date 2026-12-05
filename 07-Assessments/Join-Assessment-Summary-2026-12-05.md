@@ -26,3 +26,6 @@ Next: J011. See revision queue and weakness tracker. Guided solutions do not cou
 
 ## J011-B — NULL-key joins
 Score 9/10 independent prediction: ordinary LEFT 5 (unmatched A IDs 3,4,5), FULL 8, null-safe INNER 6, null-safe LEFT 7. Last question omitted repeated IDs (1,2,3,3,4,4,5). All four row counts and pair sets actually verified via Python sqlite3 runtime version 3.46.1 in this turn. SQL Server not executed. J011-A deferred, not passed. Next J011-C source vs generated NULL.
+
+## J011-C — Source vs JOIN-generated NULL
+9/10: Q1 2/2 (IDs 2,4), Q2 2/2 (ID 4), Q3 3/3 (correct non-null order identifier), Q4 2/3 (definitions lacked explicit Priya/Neha examples and precise no-match meaning). Actual SQLite 3.46.1 execution confirmed both queries: A [(2,Priya),(4,Neha)], B [(4,Neha)]. SQL Server not tested. Next J011-D aggregates after outer joins.
