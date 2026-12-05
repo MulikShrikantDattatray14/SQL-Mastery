@@ -10,7 +10,7 @@ Prioritize recurring errors, interview importance, guided attempts and overdue r
 | Date boundaries | High | Prior practice | Diagnostic needed | Day 1 | Pending |
 
 ## JOIN revision checkpoint — 2026-12-05
-Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Join-Grain-and-Aggregation-Foundations.md); individual historic cards still require backfill. R040–R050 below are recorded from the recent sessions. Due dates are proposed, not completed reviews.
+Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Join-Grain-and-Aggregation-Foundations.md); individual historic cards still require backfill. R040–R052 below are recorded from the recent sessions. Due dates are proposed, not completed reviews.
 
 | ID | Recall target | Priority | Next review |
 |---|---|---|---|
@@ -26,3 +26,6 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 | R049 | Ordinary INNER JOIN predicate in ON vs WHERE gives equivalent results | High | 2026-12-06 |
 
 | R050 | WHERE predicate OR right-side non-null key IS NULL preserves customers with no matches on key, but loses customers with only non-qualifying matches; ON filter preserves both | High | 2026-12-06 |
+
+| R051 | Ordinary equality does not match NULL keys, even NULL to NULL; explicit null-safe matching can | High | 2026-12-06 |
+| R052 | NULL-safe matching produces m × n pairs for m and n NULL keys; business semantics determine whether this is appropriate | High | 2026-12-06 |

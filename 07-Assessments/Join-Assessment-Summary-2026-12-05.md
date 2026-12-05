@@ -23,3 +23,6 @@ Historical scores as recorded in coaching sessions; different rubrics are not di
 J010-D actual SQLite 3.46.1 execution: A 4 rows (1/2/3/4), B 2 rows (1/3), C 3 rows (1/3/4). SQL Server untested.
 
 Next: J011. See revision queue and weakness tracker. Guided solutions do not count as independently solved.
+
+## J011-B — NULL-key joins
+Score 9/10 independent prediction: ordinary LEFT 5 (unmatched A IDs 3,4,5), FULL 8, null-safe INNER 6, null-safe LEFT 7. Last question omitted repeated IDs (1,2,3,3,4,4,5). All four row counts and pair sets actually verified via Python sqlite3 runtime version 3.46.1 in this turn. SQL Server not executed. J011-A deferred, not passed. Next J011-C source vs generated NULL.
