@@ -17,3 +17,5 @@
 | Requirement reading | J010-C omitted explicit row counts in Q4 | Read all subparts and verify before submitting |
 
 | ON vs WHERE OR IS NULL | J010-D 9/10, correctly distinguished no orders from only non-qualifying orders; counted one NULL-extended row as an ON match | Targeted correction complete; delayed recall pending |
+
+| Aggregate NULL semantics | J011-D Amit SUM(2000,NULL) predicted NULL instead of 2000; COALESCE extra trailing syntax | Corrected; delayed recall R056/R057 pending |

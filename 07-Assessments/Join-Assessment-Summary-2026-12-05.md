@@ -29,3 +29,6 @@ Score 9/10 independent prediction: ordinary LEFT 5 (unmatched A IDs 3,4,5), FULL
 
 ## J011-C — Source vs JOIN-generated NULL
 9/10: Q1 2/2 (IDs 2,4), Q2 2/2 (ID 4), Q3 3/3 (correct non-null order identifier), Q4 2/3 (definitions lacked explicit Priya/Neha examples and precise no-match meaning). Actual SQLite 3.46.1 execution confirmed both queries: A [(2,Priya),(4,Neha)], B [(4,Neha)]. SQL Server not tested. Next J011-D aggregates after outer joins.
+
+## J011-D — Aggregates after outer joins
+9.25/10: Q1 3.75/4 (15/16 values; Amit SUM incorrectly NULL), Q2 2/2 (COUNT order_id), Q3 1.5/2 (correct COALESCE concept, extra trailing ,0)), Q4 2/2 (missing information versus missing matching records). Actual container Python sqlite3 3.46.1 execution in this turn verified rows (id,row_count,total_orders,known_amount_count,sum,coalesced_sum): (1,2,2,2,2000,2000),(2,1,1,0,NULL,0),(3,2,2,1,2000,2000),(4,1,0,0,NULL,0). SQL Server untested. J011 teaching complete; J011-A deferred. Next J012.

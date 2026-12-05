@@ -10,7 +10,7 @@ Prioritize recurring errors, interview importance, guided attempts and overdue r
 | Date boundaries | High | Prior practice | Diagnostic needed | Day 1 | Pending |
 
 ## JOIN revision checkpoint — 2026-12-05
-Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Join-Grain-and-Aggregation-Foundations.md); individual historic cards still require backfill. R040–R054 below are recorded from the recent sessions. Due dates are proposed, not completed reviews.
+Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Join-Grain-and-Aggregation-Foundations.md); individual historic cards still require backfill. R040–R057 below are recorded from the recent sessions. Due dates are proposed, not completed reviews.
 
 | ID | Recall target | Priority | Next review |
 |---|---|---|---|
@@ -32,3 +32,7 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 
 | R053 | Source NULL is missing source information; outer-join-generated NULL means no qualifying match | High | 2026-12-06 |
 | R054 | Identify unmatched rows using a guaranteed non-null right-side identifier, not a nullable business attribute | High | 2026-12-06 |
+
+| R055 | COUNT(*) counts NULL-extended rows; COUNT(non-null right identifier) counts matches at the joined grain | High | 2026-12-06 |
+| R056 | SUM ignores NULL; mixed known and NULL values yield the sum of known values; all NULL yields NULL | High | 2026-12-06 |
+| R057 | COALESCE(SUM(amount),0) can conflate missing amounts and no orders; preserve counts when distinction matters | High | 2026-12-06 |
