@@ -6,3 +6,6 @@ Diagnostic → teach → demonstrate → independent approach (score /10) → in
 
 ## Progress persistence policy (2026-12-05)
 After each substantive lesson or assessment, update the relevant repository's checkpoint, canonical notes, assessment evidence, revision queue and weakness status as applicable. Verify successful commits; report any sync failure rather than claiming success. No separate reminder from the learner is required during active sessions. Preserve independent and guided scores separately. Resume from the latest verified checkpoint. Apply across SQL, Python and Data Modelling. This is an in-session workflow, not an unattended background process. Current planned allocation: 8.5 hours on regular days, half on Sundays, 50/30/20 split after JOINs, adjusted to actual availability.
+
+## V2.0 — Concept-wise mastery (2026-12-05)
+Use [concept mastery system](Concept-Mastery-System.md) for SQL first, then extend to other DE subjects when requested. Map every accessible PNP (205) and BossCoder (126 learner-reported) question to primary and secondary concept IDs; audit complete sources before claiming coverage. Maintain canonical concept notes, linked practice attempts, individual recall cards, weakness retests and mastery evidence. No arbitrary question count alone establishes mastery.

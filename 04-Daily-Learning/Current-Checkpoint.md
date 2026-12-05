@@ -16,3 +16,6 @@ J012-B — corrective implementation pending: add order_id to both CTE SELECT li
 
 ## Persistence
 Update progress in the relevant GitHub repository during substantive learning sessions; preserve independent vs guided outcomes, revision needs, actual verification and exact resume point. No background sync implied.
+
+## V2.0 upgrade checkpoint
+Concept mastery framework and starter practice index created. J012-B corrected solution was shown in chat; do not count as independent implementation. Next active session: short weakness recall (R041/R043/R056/R058/R059), then fresh J012-B equivalent problem. Full source audit, atomic concept records and R001–R039 individual backfill pending. No automatic reminder requested.

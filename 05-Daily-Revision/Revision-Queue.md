@@ -39,3 +39,6 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 
 | R058 | A joined dataset may have an identifiable combination grain even if unsuitable for the report | High | 2026-12-06 |
 | R059 | Independent child joins multiply counts per parent; each child metric repeats by the other child's multiplicity | High | 2026-12-06 |
+
+## Revision operating policy V2.0
+See [concept mastery system](../00-Roadmap/Concept-Mastery-System.md). Review at next active session; suggested dates are not automated reminders. Start with recurring implementation errors R041/R043/R040, then R056/R057, R058/R059 and R047/R048/R050. Track independent answers, score and next due per card; do not mark a review completed before the learner responds. Historical R001–R039 individual backfill pending.
