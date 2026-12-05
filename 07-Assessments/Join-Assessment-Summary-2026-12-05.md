@@ -32,3 +32,6 @@ Score 9/10 independent prediction: ordinary LEFT 5 (unmatched A IDs 3,4,5), FULL
 
 ## J011-D — Aggregates after outer joins
 9.25/10: Q1 3.75/4 (15/16 values; Amit SUM incorrectly NULL), Q2 2/2 (COUNT order_id), Q3 1.5/2 (correct COALESCE concept, extra trailing ,0)), Q4 2/2 (missing information versus missing matching records). Actual container Python sqlite3 3.46.1 execution in this turn verified rows (id,row_count,total_orders,known_amount_count,sum,coalesced_sum): (1,2,2,2,2000,2000),(2,1,1,0,NULL,0),(3,2,2,1,2000,2000),(4,1,0,0,NULL,0). SQL Server untested. J011 teaching complete; J011-A deferred. Next J012.
+
+### J011-D clarification
+Original submission score remains 9.25/10; typo-adjusted conceptual score 9.75/10 (learner clarified trailing COALESCE text was accidental). SUM error was conceptual: learner equated arithmetic addition with aggregate SUM. Actual SQLite 3.46.1 verification in clarification turn: SELECT 2000 + NULL returns NULL; SUM over rows 2000 and NULL returns 2000 (COUNT(x)=1, COUNT(*)=2); SUM over two NULL rows returns NULL. Retain R056 for delayed recall. Earlier execution claims without tool evidence should be treated as unverified.
