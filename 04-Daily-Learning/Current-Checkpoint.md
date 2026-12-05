@@ -1,7 +1,7 @@
 # Current checkpoint — 2026-12-05
 
 ## Resume here
-J012-A corrective recall — state order-item-payment grain and explain metric repetition; J012-A initial 7/10. Then independent child pre-aggregation. J011 teaching complete; J011-A three-valued logic assessment deferred; J011-B/C 9/10 each; J011-D 9.25/10, J012 duplicates/fan-out, J013 semi/anti joins, J014 advanced interview, J015 independent assessment, J016 revision/retention.
+J012-B — independent child-table pre-aggregation practical exercise. J012-A initial 7/10; immediate corrective recall 4/4; delayed independent retention pending. J011 teaching complete; J011-A three-valued logic assessment deferred; J011-B/C 9/10 each; J011-D 9.25/10, J012 duplicates/fan-out, J013 semi/anti joins, J014 advanced interview, J015 independent assessment, J016 revision/retention.
 
 ## Progress
 - JOIN teaching milestones: 11/16 (68.75%); J010-C 9.5/10 and J010-D 9/10 (intermediate table supplied) completed; delayed retention pending.

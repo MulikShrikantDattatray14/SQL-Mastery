@@ -38,3 +38,6 @@ Original submission score remains 9.25/10; typo-adjusted conceptual score 9.75/1
 
 ## J012-A — Independent child fan-out
 Final score 7/10 (2+2+0+3). Correct 3 intermediate rows, 6 final rows (4/2 per order), all six source/join totals; incorrectly stated no precise grain, omitted inflation explanations. Actual container Python sqlite3 3.46.1 verified source totals (3000,3000,3000), final (6 rows,8000,6000,4000); per order 101 (4,4000,2000,2000), 102 (2,4000,4000,2000). SQL Server untested. Corrective recall pending. Earlier runtime claims without tool evidence remain unverified.
+
+### J012-A corrective recall
+4/4 immediate guided recall: correctly stated one row per order-item-payment combination and independent child row multiplication. Coach clarified item amount repeats once per matching payment for its order. Initial 7/10 remains unchanged; fresh independent retention pending. No new runtime execution in this turn. Next J012-B.

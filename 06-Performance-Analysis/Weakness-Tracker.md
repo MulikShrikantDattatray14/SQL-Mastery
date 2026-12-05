@@ -21,3 +21,5 @@
 | Aggregate NULL semantics | J011-D Amit SUM(2000,NULL) predicted NULL instead of 2000; COALESCE extra trailing syntax | Corrected; delayed recall R056/R057 pending |
 
 | Multi-child combination grain | J012-A 7/10; all counts and totals correct, no precise grain asserted; inflation explanations omitted | Corrective recall pending R058/R059 |
+
+J012-A immediate corrective recall 4/4; R058/R059 remain queued for delayed independent review.
