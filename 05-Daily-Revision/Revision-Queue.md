@@ -8,3 +8,19 @@ Prioritize recurring errors, interview importance, guided attempts and overdue r
 | Intermediate grain | High | Prior practice | Diagnostic needed | Day 1 | Pending |
 | Conditional aggregation and NULLs | High | Prior practice | Diagnostic needed | Day 1 | Pending |
 | Date boundaries | High | Prior practice | Diagnostic needed | Day 1 | Pending |
+
+## JOIN revision checkpoint — 2026-12-05
+Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Join-Grain-and-Aggregation-Foundations.md); individual historic cards still require backfill. R040–R049 below are recorded from the recent sessions. Due dates are proposed, not completed reviews.
+
+| ID | Recall target | Priority | Next review |
+|---|---|---|---|
+| R040 | Trace each metric across CTE projections and aliases | High | 2026-12-06 |
+| R041 | GROUP BY does not expose a grouping key unless selected | High | 2026-12-06 |
+| R042 | Later LEFT JOIN cannot restore earlier eliminated transactional rows | High | 2026-12-06 |
+| R043 | COALESCE missing numeric metrics to zero when required | High | 2026-12-06 |
+| R044 | Explicit grouped columns and aggregate expressions instead of SELECT * | High | 2026-12-06 |
+| R045 | Subsequent INNER JOIN may remove earlier preserved rows | Medium | 2026-12-08 |
+| R046 | Choose JOIN by intended population, not sample equivalence | High | 2026-12-06 |
+| R047 | One NULL-extended row per preserved left row with zero qualifying matches | High | 2026-12-06 |
+| R048 | Rejected individual right rows do not generate extra NULL rows | High | 2026-12-06 |
+| R049 | Ordinary INNER JOIN predicate in ON vs WHERE gives equivalent results | High | 2026-12-06 |

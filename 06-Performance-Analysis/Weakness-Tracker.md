@@ -4,3 +4,14 @@
 |---|---|---|---|---|---|---|
 | Grain and fan-out | Premature country grouping and row counting | P053 prior guided practice | Customer-level grain not established | Independent diagnostic | Pending | Open |
 | Eligibility | Missing first order and lower bound | P053 | Incomplete requirement translation | Boundary drill | Pending | Open |
+
+## Checkpoint 2026-12-05
+| Competency | Evidence | Status / action |
+|---|---|---|
+| Grain alignment and pre-aggregation | F007 independently planned correct stages, incomplete metrics | Demonstrated conceptually; revisit independent implementation |
+| Intermediate grain precision | F007 called direct join admission/hospital grain instead of treatment grain | Open; predict grain before each join |
+| Metric mapping, CTE propagation, aliases | F007 and F008 omitted count, projected key or alias | High priority; use output-to-source mapping and pre-submit checklist |
+| Record preservation and NULL handling | F008 INNER JOIN lost unpaid orders; corrected join type but missing COALESCE | Open; unpaid orders and zero-order customers |
+| JOIN selection | J009 chose FULL instead of LEFT twice | Review orphan records and driving population |
+| ON vs WHERE | J010 attempts 6/10, 4.5/10, 9.5/10 after reteaching and fresh dataset | Corrective understanding demonstrated; delayed retention pending |
+| Requirement reading | J010-C omitted explicit row counts in Q4 | Read all subparts and verify before submitting |
