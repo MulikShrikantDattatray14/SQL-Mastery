@@ -35,3 +35,6 @@ Score 9/10 independent prediction: ordinary LEFT 5 (unmatched A IDs 3,4,5), FULL
 
 ### J011-D clarification
 Original submission score remains 9.25/10; typo-adjusted conceptual score 9.75/10 (learner clarified trailing COALESCE text was accidental). SUM error was conceptual: learner equated arithmetic addition with aggregate SUM. Actual SQLite 3.46.1 verification in clarification turn: SELECT 2000 + NULL returns NULL; SUM over rows 2000 and NULL returns 2000 (COUNT(x)=1, COUNT(*)=2); SUM over two NULL rows returns NULL. Retain R056 for delayed recall. Earlier execution claims without tool evidence should be treated as unverified.
+
+## J012-A — Independent child fan-out
+Final score 7/10 (2+2+0+3). Correct 3 intermediate rows, 6 final rows (4/2 per order), all six source/join totals; incorrectly stated no precise grain, omitted inflation explanations. Actual container Python sqlite3 3.46.1 verified source totals (3000,3000,3000), final (6 rows,8000,6000,4000); per order 101 (4,4000,2000,2000), 102 (2,4000,4000,2000). SQL Server untested. Corrective recall pending. Earlier runtime claims without tool evidence remain unverified.

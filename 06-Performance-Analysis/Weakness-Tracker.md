@@ -19,3 +19,5 @@
 | ON vs WHERE OR IS NULL | J010-D 9/10, correctly distinguished no orders from only non-qualifying orders; counted one NULL-extended row as an ON match | Targeted correction complete; delayed recall pending |
 
 | Aggregate NULL semantics | J011-D Amit SUM(2000,NULL) predicted NULL instead of 2000; COALESCE extra trailing syntax | Corrected; delayed recall R056/R057 pending |
+
+| Multi-child combination grain | J012-A 7/10; all counts and totals correct, no precise grain asserted; inflation explanations omitted | Corrective recall pending R058/R059 |
