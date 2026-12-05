@@ -23,3 +23,5 @@
 | Multi-child combination grain | J012-A 7/10; all counts and totals correct, no precise grain asserted; inflation explanations omitted | Corrective recall pending R058/R059 |
 
 J012-A immediate corrective recall 4/4; R058/R059 remain queued for delayed independent review.
+
+J012-B: recurring missing CTE projected grouping key (R041) and missing COALESCE for unmatched child metrics (R043/R057). Correct architecture independently demonstrated; implementation correction pending. Handwriting syntax excluded from review.

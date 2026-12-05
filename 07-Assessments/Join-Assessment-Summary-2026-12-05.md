@@ -41,3 +41,6 @@ Final score 7/10 (2+2+0+3). Correct 3 intermediate rows, 6 final rows (4/2 per o
 
 ### J012-A corrective recall
 4/4 immediate guided recall: correctly stated one row per order-item-payment combination and independent child row multiplication. Coach clarified item amount repeats once per matching payment for its order. Initial 7/10 remains unchanged; fresh independent retention pending. No new runtime execution in this turn. Next J012-B.
+
+### J012-B — handwritten submission, logic review
+Approach 9/10 provisional (inferred from code; handwriting syntax not graded). Correct separate child aggregation by order_id, Orders driving table, two LEFT JOINs and outstanding formula. Both CTEs omit projected order_id; missing COALESCE for child metrics and outstanding calculation. Actual SQLite 3.46.1 execution of normalized transcription failed: no such column i.order_id. Adding keys alone yielded rows (order_id,order_amount,items,item_amount,payments,payment_amount,outstanding): (101,1000,2,1000,2,1000,0),(102,2000,2,2000,1,1000,1000),(103,1500,1,1500,NULL,NULL,NULL),(104,500,NULL,NULL,1,500,0). SQL Server untested. Final implementation score pending; corrective attempt required. Revisit R041, R043, R057.
