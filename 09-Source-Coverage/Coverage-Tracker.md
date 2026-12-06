@@ -1,3 +1,12 @@
+
+## V2 source audit baseline — approved 2026-12-06
+PNP 16 foundation chapters and 205 questions (100 P,100 A,5 X) inventoried; original-item reconciliation pending. BossCoder original class notes and assignments required; reported 126 not verified.
+
+Maintain source locator → atomic concept/exercise → canonical ID → original-inspection evidence → teaching → independent result → retention. Status: pending full reconciliation. Do not claim zero omissions until complete.
+
+
+## Historical record — superseded where conflicting
+
 # Source coverage
 
 | Material | Location | Verification |
