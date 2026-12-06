@@ -1,3 +1,8 @@
+# Governing sequence amendment — 2026-12-07
+Learner explicitly requires completing the current JOIN sequence and its independent mastery checks first, then restarting from SQL-F01 — Database introduction (not Q003-C as the starting point). Follow the approved competency-map order at Layer 1 depth: fundamentals, functions/aggregation, JOINs retention and any remaining gaps, CASE/sets, subqueries/CTEs, windows, interview patterns, production SQL, final assessments. Previously taught units receive fresh diagnostics and corrective teaching as needed; preserve every original score and revision obligation, including Q003-C at its appropriate position. No unnecessary repetition of independently retained mastery, no skipping unverified fundamentals, no arbitrary topic jumps; spaced recall and prerequisite correction remain allowed. Dates provisional; no advancement based only on time. Current immediate checkpoint unchanged: delayed recall then J014-C. No learning credit for this amendment.
+
+---
+
 # Active Layer 1 checkpoint — 2026-12-07
 Approved SQL Layer 1 plan: [curriculum](../01-Curriculum/Layer-1-SQL-Employability-V3.md). Next: delayed recall R043/R056/R058/R059 and NOT IN, then J014-C. JOIN teaching 13/16. J014-A 3/10, J014-B 6/10 original scores preserved. Day 1 360 minutes planned; actual unlogged. Prior parallel plan superseded prospectively; all historical records below preserved.
 
