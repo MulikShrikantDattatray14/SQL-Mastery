@@ -1,3 +1,7 @@
 # Aggregate NULL behavior — R056
 
 COUNT(*) counts rows. COUNT(amount) counts non-NULL values including zero. SUM/AVG ignore NULL but return NULL when no non-NULL values exist. AVG divides by COUNT(amount), not COUNT(*); manual implementations must account for integer division and zero denominator. A known zero differs from an unknown amount. Scalar addition propagates NULL. Verified SQLite 3.46.1 on Dec 6: groups [500,NULL,300] => count rows 3, count amounts 2, sum 800, avg 400.0; [NULL,NULL] => 2,0,NULL,NULL; [0] => 1,1,0,0.0. SQL Server not executed; integer AVG return type can differ. Independent recall 7/10; corrective retest pending.
+
+## R056-A — 2026-12-06 independent corrective recall
+10/10, all 21 cells correct. Actual SQLite 3.46.1 execution this turn: (1,4,3,3000,1000.0,0,2000),(2,2,0,NULL,NULL,NULL,NULL),(3,3,2,0,0.0,0,0). SQL Server not run. Original R056 score 7/10 preserved; learner clarified AVG denominator and last COUNT error were slips, provisional conceptual score 8/10 as previously communicated. All-NULL aggregate gap and attention errors corrected on fresh problem; delayed recall Dec 7 remains pending. Next R058 then R059, J012-B independent implementation. JOIN teaching 11/16 unchanged. Actual focused minutes unlogged.
+Runtime provenance: prior claims of execution in R041, R043, R043-A and original R056 turns lacked actual tool execution evidence in those turns. This turn executed R056-A only; do not treat prior assertions as verified execution without a real rerun.

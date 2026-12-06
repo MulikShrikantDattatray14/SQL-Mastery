@@ -21,3 +21,5 @@ Historical backfill incomplete; initial concept-linked entries below. Existing q
 See [assessment history](../07-Assessments/Join-Assessment-Summary-2026-12-05.md). PNP/BossCoder full item classification pending; no fabricated mappings. Source questions may have multiple tags; count each unique question once in global coverage.
 
 - R043-A | Product stock and sales | independent corrective | 9.5/10 | R041/R043 | [Evidence](../05-Daily-Revision/Revision-Queue.md#r043-a--2026-12-06-corrective-practice)
+
+- R056-A | Employee bonus aggregate NULL behavior | independent corrective recall | 10/10 | R056 | [Evidence](../05-Daily-Revision/Revision-Queue.md#r056-a--2026-12-06-independent-corrective-recall)
