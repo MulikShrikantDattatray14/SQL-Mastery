@@ -56,3 +56,6 @@ Independent logical score 5/10 (0/3,3/3,0/2,2/2); missing O alias in proposed co
 
 ## J013-C — 2026-12-06
 Independent corrective recall 5/5. Answers UNKNOWN,FALSE,TRUE,UNKNOWN,TRUE. Actual container SQLite 3.46.1 execution returned (None,0,1,None,1); SQL Server not executed. Learner's exact golden rule and identified root cause: “The NULL value affects NOT IN, but it does not affect our correlated NOT EXISTS query.” Scope: ordinary correlated equality predicate, where right NULL does not match; NOT IN may be UNKNOWN for unmatched values when its list contains NULL. Original J013-B 5/10 preserved; delayed review Dec 7. J013 teaching complete, 13/16 JOIN milestones (81.25%); next J014 advanced interview patterns. Actual minutes unlogged. Earlier execution claims not verified by this test.
+
+## Subject switch — 2026-12-06
+Learner requests pause SQL after morning session, complete today's Python target next, then DM/DBMS and return to SQL. Exact SQL resume: J014-C final corrective check, upper boundary exception and LEFT JOIN fan-out. JOIN milestone coverage 13/16 (81.25%); daily weighted SQL 120/127.5 (94.12%), overall 120/255 (47.06%); Python and DM not started. Original targets unchanged, rebalance at active 23:00 review. Actual minutes unlogged.
