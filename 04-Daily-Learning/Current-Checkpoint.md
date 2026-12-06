@@ -1,3 +1,13 @@
+## Session handoff — December 7, 2026, 09:00 IST
+SQL Layer 1 Day 1; 360 planned minutes, no new learning credit. Four 90-minute blocks:
+1. Active recall and retention: R043 (15m); R056 (10m); R058 (10m); R059 (15m); NOT IN vs NOT EXISTS NULL trap (10m); J014-C independent assessment (30m).
+2. Advanced JOINs and weakness correction: Overlapping ranges and boundaries (20m); Unmatched records and LEFT JOIN (20m); Fan-out and cardinality correction (20m); Multi-table JOIN practical (30m).
+3. Independent SQL problem solving: Multi-child JOIN and preaggregation (30m); NULL-safe business metrics (30m); Non-equi and temporal matching (30m).
+4. Assessment, revision and verification: Advanced boundary cases (30m); Timed mixed assessment (30m); Important learnings and weakness analysis (15m); GitHub sync and revision queue (15m).
+Start R043 delayed recall, one question at a time without hints. Finish current JOIN mastery then restart SQL-F01 Database introduction and follow approved curriculum in order, preserving all prior scores and recall obligations. Career support after readiness: search verified roles, screen eligibility, tailor applications and assist submissions only where supported and authorized. No salary guarantee. No reminder requested. Atomic source reconciliation and historical evidence backfill remain pending.
+
+---
+
 # Governing sequence amendment — 2026-12-07
 Learner explicitly requires completing the current JOIN sequence and its independent mastery checks first, then restarting from SQL-F01 — Database introduction (not Q003-C as the starting point). Follow the approved competency-map order at Layer 1 depth: fundamentals, functions/aggregation, JOINs retention and any remaining gaps, CASE/sets, subqueries/CTEs, windows, interview patterns, production SQL, final assessments. Previously taught units receive fresh diagnostics and corrective teaching as needed; preserve every original score and revision obligation, including Q003-C at its appropriate position. No unnecessary repetition of independently retained mastery, no skipping unverified fundamentals, no arbitrary topic jumps; spaced recall and prerequisite correction remain allowed. Dates provisional; no advancement based only on time. Current immediate checkpoint unchanged: delayed recall then J014-C. No learning credit for this amendment.
 
