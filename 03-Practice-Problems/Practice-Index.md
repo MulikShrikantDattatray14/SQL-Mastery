@@ -19,3 +19,5 @@ Historical backfill incomplete; initial concept-linked entries below. Existing q
 | J008-G | Coach | SQL-JOIN-012 | Independent reattempt pending | Supplier report |
 
 See [assessment history](../07-Assessments/Join-Assessment-Summary-2026-12-05.md). PNP/BossCoder full item classification pending; no fabricated mappings. Source questions may have multiple tags; count each unique question once in global coverage.
+
+- R043-A | Product stock and sales | independent corrective | 9.5/10 | R041/R043 | [Evidence](../05-Daily-Revision/Revision-Queue.md#r043-a--2026-12-06-corrective-practice)
