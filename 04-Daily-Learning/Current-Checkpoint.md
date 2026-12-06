@@ -1,3 +1,8 @@
+# Active Layer 1 checkpoint — 2026-12-07
+Approved SQL Layer 1 plan: [curriculum](../01-Curriculum/Layer-1-SQL-Employability-V3.md). Next: delayed recall R043/R056/R058/R059 and NOT IN, then J014-C. JOIN teaching 13/16. J014-A 3/10, J014-B 6/10 original scores preserved. Day 1 360 minutes planned; actual unlogged. Prior parallel plan superseded prospectively; all historical records below preserved.
+
+---
+
 # Current checkpoint — 2026-12-05
 
 ## Resume here
