@@ -79,3 +79,6 @@ Independent 10/10 (3/3 INNER vs semi, 2/2 cardinality, 5/5 NOT EXISTS). Correct 
 
 ## SELECT 1 — supplementary concept, 2026-12-06
 SELECT 1 projects a constant, not the first column or row. Without FROM it yields one row in SQLite and T-SQL; with FROM it yields one constant per qualifying row (unless other query operations change cardinality). EXISTS checks whether any row exists, not its projected value. Simple EXISTS subqueries selecting 1, *, 100, 0, NULL or order_id are equivalent; SELECT 1 expresses intent, not guaranteed speed. Actual container execution on this turn: SQLite 3.46.1, SELECT 1 => [(1,)], SELECT 1 FROM Orders => three ones; all six EXISTS projections gave [1,0,1,0] for customers 1–4; NOT EXISTS for customer 2 => 1. SQL Server not run. Learner requested explanation; supplementary recall pending, then resume J013-B. JOIN teaching 12/16 unchanged. Prior runtime assertions not verified by this test.
+
+## SELECT 1 supplementary recall — 2026-12-06
+4/5; Q1–3 and Q5 correct; Q4 NOT EXISTS wrongly FALSE despite no matches. Actual container SQLite 3.46.1 executed this turn with Orders (101,1),(102,1),(103,3),(104,NULL): truth results (1,1,0,1). SQL Server not executed. Distinguish projection from existence truth; retest negation during J013-B, next delayed review Dec 7. JOIN teaching 12/16. Prior runtime claims are not established by this test.
