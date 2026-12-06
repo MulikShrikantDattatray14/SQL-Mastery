@@ -15,7 +15,7 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 | ID | Recall target | Priority | Next review |
 |---|---|---|---|
 | R040 | Trace each metric across CTE projections and aliases | High | 2026-12-06 |
-| R041 | GROUP BY does not expose a grouping key unless selected | High | 2026-12-06 |
+| R041 | GROUP BY does not expose a grouping key unless selected | High | 2026-12-09 |
 | R042 | Later LEFT JOIN cannot restore earlier eliminated transactional rows | High | 2026-12-06 |
 | R043 | COALESCE missing numeric metrics to zero when required | High | 2026-12-06 |
 | R044 | Explicit grouped columns and aggregate expressions instead of SELECT * | High | 2026-12-06 |
@@ -42,3 +42,6 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 
 ## Revision operating policy V2.0
 See [concept mastery system](../00-Roadmap/Concept-Mastery-System.md). Review at next active session; suggested dates are not automated reminders. Start with recurring implementation errors R041/R043/R040, then R056/R057, R058/R059 and R047/R048/R050. Track independent answers, score and next due per card; do not mark a review completed before the learner responds. Historical R001–R039 individual backfill pending.
+
+## 2026-12-06 — Day 1 active recall
+- R041: independent 10/10 (validity 2/2, output 4/4, reasoning 4/4). Learner correctly predicted two identical 1000 rows and only total_amount column; correctly identified missing order_id prevents subsequent join. Terminology refined: join column required for this predicate, declared FK constraint not required. SQLite 3.46.1 actually executed: columns ['total_amount'], rows [(1000,), (1000,)]; join attempt error `no such column: I.order_id`. SQL Server not executed. Next recall Dec 9; mastery not yet established. Next active question R043.
