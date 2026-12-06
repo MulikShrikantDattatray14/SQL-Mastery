@@ -1,0 +1,3 @@
+# Aggregate NULL behavior — R056
+
+COUNT(*) counts rows. COUNT(amount) counts non-NULL values including zero. SUM/AVG ignore NULL but return NULL when no non-NULL values exist. AVG divides by COUNT(amount), not COUNT(*); manual implementations must account for integer division and zero denominator. A known zero differs from an unknown amount. Scalar addition propagates NULL. Verified SQLite 3.46.1 on Dec 6: groups [500,NULL,300] => count rows 3, count amounts 2, sum 800, avg 400.0; [NULL,NULL] => 2,0,NULL,NULL; [0] => 1,1,0,0.0. SQL Server not executed; integer AVG return type can differ. Independent recall 7/10; corrective retest pending.
