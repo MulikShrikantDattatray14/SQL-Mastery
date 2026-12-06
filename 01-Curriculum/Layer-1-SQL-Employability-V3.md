@@ -1,3 +1,8 @@
+# Governing sequence amendment — 2026-12-07
+Learner explicitly requires completing the current JOIN sequence and its independent mastery checks first, then restarting from SQL-F01 — Database introduction (not Q003-C as the starting point). Follow the approved competency-map order at Layer 1 depth: fundamentals, functions/aggregation, JOINs retention and any remaining gaps, CASE/sets, subqueries/CTEs, windows, interview patterns, production SQL, final assessments. Previously taught units receive fresh diagnostics and corrective teaching as needed; preserve every original score and revision obligation, including Q003-C at its appropriate position. No unnecessary repetition of independently retained mastery, no skipping unverified fundamentals, no arbitrary topic jumps; spaced recall and prerequisite correction remain allowed. Dates provisional; no advancement based only on time. Current immediate checkpoint unchanged: delayed recall then J014-C. No learning credit for this amendment.
+
+---
+
 # SQL Layer 1 — Employability Mastery V3.0
 Approved 2026-12-06. Start 2026-12-07. Target competitive INR 20 LPA+ opportunities, not guaranteed salary. 72 focused hours (12 six-hour equivalents, 13 calendar days provisionally Dec 7–19); 6h Mon–Sat, 3h Sunday. All existing V2 148 units and historical learning preserved. Pareto prioritization, not arbitrary 20% quota. Only SQL primary until exit gate; earlier subject work queued. No new learning credit.
 
