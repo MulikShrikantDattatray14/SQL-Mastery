@@ -73,3 +73,6 @@ Learner reports source total errors (items 2000 vs 5000; payments 3000 vs 4000) 
 
 ## J012-C — 2026-12-06
 Independent 10/10. Actual revenue 4000; direct joined SUM 6000; SUM(DISTINCT amount) 3000; learner correctly explains equal amounts belonging to different orders and proposes pre-aggregating items by order_id. Actual container SQLite 3.46.1 execution this turn returned 4000, (6000,3000), and 4000 after preaggregation; SQL Server not executed. R028 recall successful; delayed review Dec 9. J012 teaching complete, JOIN teaching 12/16 (75%); mastery pending R043 and independent retention. Next J013 semi/anti joins. Actual minutes unlogged. Prior runtime claims not verified by this execution.
+
+## J013-A — 2026-12-06
+Independent 10/10 (3/3 INNER vs semi, 2/2 cardinality, 5/5 NOT EXISTS). Correct correlated predicate O.customer_id=C.customer_id AND O.order_id>101. Actual container Python SQLite 3.46.1 execution confirmed [(2,'Priya'),(4,'Neha')]. SQL Server not run. Next J013-B NOT IN NULL trap; teaching remains 12/16 until J013 complete. Revision Dec 9 proposed. Earlier execution claims not verified by this test. Actual minutes unlogged.
