@@ -19,3 +19,6 @@ Update progress in the relevant GitHub repository during substantive learning se
 
 ## V2.0 upgrade checkpoint
 Concept mastery framework and starter practice index created. J012-B corrected solution was shown in chat; do not count as independent implementation. Next active session: short weakness recall (R041/R043/R056/R058/R059), then fresh J012-B equivalent problem. Full source audit, atomic concept records and R001–R039 individual backfill pending. No automatic reminder requested.
+
+## Day 1 active checkpoint — 2026-12-06
+R041 independent recall 10/10; R043 6/10, implementation gap persists. Next: fresh corrective R043 challenge, then R056, R058, R059 and independent J012-B. JOIN teaching unchanged 11/16. Actual minutes unlogged. See revision queue for evidence and runtime verification.

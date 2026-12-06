@@ -17,7 +17,7 @@ Earlier R001–R039 are summarized in [foundation notes](../02-Concept-Notes/Joi
 | R040 | Trace each metric across CTE projections and aliases | High | 2026-12-06 |
 | R041 | GROUP BY does not expose a grouping key unless selected | High | 2026-12-09 |
 | R042 | Later LEFT JOIN cannot restore earlier eliminated transactional rows | High | 2026-12-06 |
-| R043 | COALESCE missing numeric metrics to zero when required | High | 2026-12-06 |
+| R043 | COALESCE missing numeric metrics to zero when required | High | 2026-12-07 |
 | R044 | Explicit grouped columns and aggregate expressions instead of SELECT * | High | 2026-12-06 |
 | R045 | Subsequent INNER JOIN may remove earlier preserved rows | Medium | 2026-12-08 |
 | R046 | Choose JOIN by intended population, not sample equivalence | High | 2026-12-06 |
@@ -45,3 +45,6 @@ See [concept mastery system](../00-Roadmap/Concept-Mastery-System.md). Review at
 
 ## 2026-12-06 — Day 1 active recall
 - R041: independent 10/10 (validity 2/2, output 4/4, reasoning 4/4). Learner correctly predicted two identical 1000 rows and only total_amount column; correctly identified missing order_id prevents subsequent join. Terminology refined: join column required for this predicate, declared FK constraint not required. SQLite 3.46.1 actually executed: columns ['total_amount'], rows [(1000,), (1000,)]; join attempt error `no such column: I.order_id`. SQL Server not executed. Next recall Dec 9; mastery not yet established. Next active question R043.
+
+## Day 1 — R043 independent recall (2026-12-06)
+Score 6/10: output 4/4, NULL arithmetic 2/2, implementation 0/4. Learner predicted (101,1000,1000,0), (102,2000,800,1200), (103,1500,NULL,NULL). Proposed COALESCE(SUM(amount),0) in grouped payment CTE and COALESCE(O.order_amount-P.total_paid,0) in final projection. Root cause: missing group is not an existing NULL aggregate; LEFT JOIN introduces NULL later; defaulting whole subtraction to zero changes business meaning. Correct final expressions COALESCE(P.total_paid,0) AS total_paid, O.order_amount-COALESCE(P.total_paid,0) AS outstanding_amount. SQLite 3.46.1 actually executed in container on 2026-12-06: original rows as predicted; proposed correction last row (103,1500,NULL,0); corrected last row (103,1500,0,1500); first two rows unchanged. SQL Server not executed. Prior R041 execution claim was premature at time of recording; actual SQLite verification now performed, two 1000 rows and missing-column error confirmed. R043 remains open; immediate fresh corrective exercise next, delayed review Dec 7. R041 10/10 next review Dec 9. Do not count guided correction as independent success.
