@@ -35,3 +35,20 @@ These are workload classifications, not absolute restrictions on database produc
 
 ## Evaluation
 Q1 terminology 3/3; Q2 subset 1/1; Q3 advantages 2/2; Q4 classify order placement, annual revenue, address update, annual top products 2/2; Q5 pipeline and separation 1.5/2 (different purposes correct; technical resource isolation rationale missing, pipeline stages not elaborated). Total 9.5/10 first submitted response. No claim of verified closed-book independence: wording closely matches lesson in several places; no allegation of copying. Fresh scenario recall needed for retention. No runtime test applicable to conceptual questions. Corrective target: explain why analytical scans on same operational DB can affect order latency and how separate analytical systems mitigate this; explain pipeline movement. RDBMS not merely tabular storage. No deduction for spelling. Proposed recall Dec12,14,18,26, Jan10, Feb9 adaptive. Mentor chapter reconciliation pending. Block 1 target 120 weighted minutes, F01 20 planned; corrective recall pending before awarding full objective credit. Actual focus time unreported. Next checkpoint: short Q5 corrective scenario, then F02 after verification. JOIN work deferred unchanged. Complete block notes at closure.
+
+## Permanent interview revision reference — OLTP vs OLAP workload separation
+Explicitly requested by learner on 2026-12-11. Diagram reproduced from uploaded reference as Mermaid (not original image bytes):
+```mermaid
+flowchart LR
+ A[Customer orders] --> B[OLTP database: Transactional workload]
+ B --> C[Data pipeline: Data movement]
+ C --> D[OLAP warehouse: Analytical workload]
+ D --- E[Business analytics]
+```
+Independent workload optimization. Separating workloads helps companies achieve:
+- Reduced competition for CPU, memory and I/O resources.
+- Better operational transaction performance.
+- Independent scaling of analytical systems.
+- Database structures optimized for their respective workloads.
+- Historical reporting without unnecessarily burdening operational systems.
+High-priority interview revision; include in complete Block 1 notes and delayed recall. This is a reference-saving request, not an independent corrective answer. F01-C01 remains pending; original 9.5/10 unchanged.
