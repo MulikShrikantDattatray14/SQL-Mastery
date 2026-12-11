@@ -207,3 +207,6 @@ First submitted conceptual assessment 9.5/10 (3,1,2,2,1.5). Q5 technical workloa
 
 ## SQL-F01 closed — 2026-12-11
 First submission 9.5/10, corrective 2/2 after feedback; no independent delayed retention certification. Teaching and immediate assessment complete, no runtime applicable. Evidence https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/170291e3c4103b279e1fe73f7190659cb48a3ce3/02-Concept-Notes/SQL-F01-Database-Introduction.md. Foundation Block1 20/120 weighted minutes (16.67%), actual time unlogged; F02 next (20 planned). Retention Dec12/14/18/26 Jan10 Feb9 adaptive. JOIN deferred unchanged. Source reconciliation pending; standalone notes at block closure.
+
+## SQL-F02 closure — 2026-12-11
+First submitted conceptual assessment 10/10 (2,2,1.5,1.5,1.5,1.5); minor relation-name imprecision waived, exact name Students. No corrective needed. Closed-book independence unverified, delayed retention pending. No SQL runtime applicable. Notes and original answer record: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/313625745136d74bd8a96f775360718b5038098f/02-Concept-Notes/SQL-F02-Relational-Model.md. Foundation Block1 40/120 weighted minutes (33.33%), first response mean F01/F02 97.5%, actual time unlogged. Recall Dec12/14/18/26 Jan10 Feb9 adaptive. Next F03 SQL Introduction. Source reconciliation pending; JOIN deferred unchanged.
