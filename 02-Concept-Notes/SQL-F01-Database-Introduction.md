@@ -52,3 +52,21 @@ Independent workload optimization. Separating workloads helps companies achieve:
 - Database structures optimized for their respective workloads.
 - Historical reporting without unnecessarily burdening operational systems.
 High-priority interview revision; include in complete Block 1 notes and delayed recall. This is a reference-saving request, not an independent corrective answer. F01-C01 remains pending; original 9.5/10 unchanged.
+
+## F01-C01 corrective assessment and closure — 2026-12-11
+Original user response:
+1.
+a. Historical reporting will unnecessarily burdening operational systems.
+b. increased competition for CPU, memory and I/O resources.
+c. reduce operational transaction performance.
+d.will hamper Independent scaling of analytical systems.
+2. Separating workloads among OLTP and OLAP
+WHERE business operations will be connected to OLTP database i.e transactional workload and business performance to the analytical workload and the data piepline connects both worloads.
+Separating workloads helps companies achieve:
+- Reduced competition for CPU, memory and I/O resources.
+- Better operational transaction performance.
+- Independent scaling of analytical systems.
+- Database structures optimized for their respective workloads.
+- Historical reporting without unnecessarily burdening operational systems.
+
+Corrective score 2/2 (resource competition .5, transaction performance .5, separation .5, pipeline role .5). First submission 9.5/10 preserved; corrective answer after feedback not counted as new independently retained mastery. Pipeline clarification: extracts/replicates operational data, validates/transforms as needed, loads analytical system. Teaching and immediate assessment complete; delayed independent recall pending, especially technical workload isolation and pipeline movement. No SQL runtime needed. Proposed recall Dec12/14/18/26, Jan10/Feb9 adaptive. F01 objective 20/120 weighted planned minutes complete (16.67% of new foundation Block 1); actual focus unlogged. Next SQL-F02 Relational Model. Historical JOIN blocks unchanged/deferred. Mentor source reconciliation pending. Include in standalone foundation Block 1 revision notes at closure.
